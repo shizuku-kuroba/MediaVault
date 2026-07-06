@@ -1,0 +1,218 @@
+.dashboard-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  margin-bottom: 48px;
+}
+
+.welcome-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.welcome-title i {
+  color: var(--accent-primary);
+  font-style: italic;
+}
+
+.welcome-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+}
+
+.section-heading {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+/* ── Current Reading Card ── */
+.current-reading-card {
+  display: flex;
+  gap: 32px;
+  padding: 32px;
+  background: var(--bg-card);
+  align-items: center;
+}
+
+.book-open-display {
+  display: flex;
+  box-shadow: var(--shadow-lg);
+  border-radius: 4px;
+  overflow: hidden;
+  width: 300px;
+  height: 200px;
+  background: white;
+}
+
+.book-cover-left {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+.book-page-right {
+  width: 50%;
+  padding: 16px;
+  background: #FAFAF8;
+  font-family: var(--font-heading);
+}
+
+.book-page-right h3 {
+  font-size: 0.8rem;
+  color: var(--accent-primary);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.book-page-right p {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.current-reading-info {
+  flex: 1;
+}
+
+.current-reading-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.author-text {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.progress-bar-container {
+  height: 6px;
+  background: var(--bg-secondary);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.progress-text {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ── Stats Grid ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: var(--bg-card);
+  align-items: flex-start;
+}
+
+.stat-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* ── Sidebar Components ── */
+.dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.schedule-calendar {
+  padding: 24px;
+  background: var(--bg-card);
+}
+
+.calendar-days {
+  display: flex;
+  justify-content: space-between;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+.day span { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+.day p { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-weight: 600; }
+.day.active p { background: var(--bg-secondary); color: var(--accent-primary); }
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  padding: 16px;
+  gap: 16px;
+}
+
+.activity-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 8px;
+  border-radius: var(--radius-md);
+  transition: background 0.2s;
+}
+
+.activity-item:hover { background: var(--bg-elevated); }
+.activity-item img { width: 48px; height: 64px; object-fit: cover; border-radius: 4px; box-shadow: var(--shadow-sm); }
+.activity-details h4 { font-family: var(--font-heading); font-size: 1rem; margin-bottom: 2px; }
+.activity-details p { font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 4px; }
+.activity-time { font-size: 0.7rem; color: var(--text-muted); display: flex; align-items: center; gap: 4px; }
+
+@media (max-width: 1024px) {
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .current-reading-card { flex-direction: column; align-items: flex-start; }
+}

@@ -1,0 +1,92 @@
+.tag-input-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  min-height: 38px;
+  background: white;
+  border: 1px solid var(--glass-border, #E2E8F0);
+  border-radius: var(--radius-md, 8px);
+  cursor: text;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  position: relative; /* For dropdown positioning */
+}
+
+.tag-input-container:focus-within {
+  border-color: var(--accent-primary, #6C63FF);
+  box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.15);
+}
+
+.tag-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+  border-radius: 100px;
+}
+
+.tag-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 2px;
+  margin-right: -4px;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 50%;
+  transition: color 0.15s, background 0.15s;
+}
+
+.tag-remove-btn:hover {
+  color: var(--error, #EF4444);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.tag-input-field {
+  flex: 1;
+  min-width: 120px;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  padding: 2px;
+}
+
+.tag-input-field::placeholder {
+  color: var(--text-muted);
+}
+
+.tag-suggestions-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid var(--glass-border, #E2E8F0);
+  border-radius: var(--radius-md, 8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+  padding: 4px 0;
+}
+
+.tag-suggestion-item {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tag-suggestion-item:hover {
+  background: rgba(108, 99, 255, 0.08);
+  color: var(--accent-primary, #6C63FF);
+}
